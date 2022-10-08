@@ -8,5 +8,5 @@ EFUB Slack 클론코딩팀의 백엔드 위키에 오신것을 환영합니다!
 <br>
 
 ## 🌈 기록
-
+* [웹소켓 구현기록](https://github.com/EFUB-CLONE-SLACK/SLACK_BACKEND/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%EA%B0%9C%EB%B0%9C)
 
